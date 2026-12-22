@@ -1,0 +1,20 @@
+PS> .\.venv\Scripts\python.exe -m parking.demo
+One bay, adaptive policy, accelerated sensor clock
+
+Second  Sensor reading   Decision      Confirmed at  Display
+     0  free             initial                  0  free
+     1  free             suppressed               0  free
+     2  occupied         transition               2  occupied
+    12  occupied         heartbeat               12  occupied
+    14  free             transition              14  free
+    15  free             suppressed              14  free
+    25  silence          no message              14  unknown
+    60  silence          no message              14  unknown
+    61  free             suppressed              14  unknown
+    74  free             heartbeat               74  free
+
+PS> .\.venv\Scripts\python.exe -m unittest discover -s tests -q
+----------------------------------------------------------------------
+Ran 7 tests in 1.879s
+
+OK

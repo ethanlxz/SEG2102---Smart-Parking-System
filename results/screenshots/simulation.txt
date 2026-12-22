@@ -1,0 +1,13 @@
+PS> .\.venv\Scripts\python.exe -m parking.simulate --output .local/evidence-simulation.csv
+Wrote 38 comparisons to .local\evidence-simulation.csv
+PS> (Get-FileHash .local/evidence-simulation.csv).Hash -eq (Get-FileHash results/verification/simulation.csv).Hash
+True
+PS> Import-Csv .local/evidence-simulation.csv | Where-Object { $_.slots -eq '1000' -and $_.probability -eq '0.01' -and $_.quiet -eq '60' } | Format-Table policy,requests,transitions,max_age_s,target_violations
+
+policy   requests transitions max_age_s target_violations
+------   -------- ----------- --------- -----------------
+periodic 600000   6050        0         0
+change   7050     6050        599       385138
+fixed    13858    6050        59        95067
+adaptive 26551    6050        59        0
+

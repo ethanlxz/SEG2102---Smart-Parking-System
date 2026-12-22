@@ -60,6 +60,32 @@ The linked coursework report uses a fresh set of 60 live trials under `results/v
 
 The six numbered report figures cover the data path, evaluation procedure, workload and heartbeat sensitivity, freshness and replay throughput, the nine matched-server metrics, and the observed outage timeline. Their plotted inputs are the [simulation](results/verification/simulation.csv), [short grid](results/verification/live/runs.csv), [matched trace](results/verification/overlap/runs.csv) and [timestamped display queries](results/verification/demo.txt). The [regression log](results/verification/unit-tests.txt) and [database integrity checks](results/verification/live/integrity.json) record the test outcomes.
 
+### Execution screenshots
+
+These browser screenshots show the PowerShell transcripts from a fresh run in the project venv. The original report timing data are identified separately in the benchmark screenshot because runtime varies across runs. The captured output is also available as text for the [demo and tests](results/screenshots/demo.txt), [simulation](results/screenshots/simulation.txt), and [MongoDB benchmark](results/screenshots/mongodb.txt).
+
+**MongoDB demo and regression tests.** The read-only display withdraws the expired vacancy, then shows it as free after a new confirmation. All seven tests pass.
+
+![Captured demo output showing the vacancy expire and recover, followed by seven passing tests](results/screenshots/demo.png)
+
+**Simulation.** The regenerated CSV matches the report dataset byte for byte. At 1,000 bays and 1% turnover, adaptive updates send 26,551 requests, retain all 6,050 transitions and produce zero age-target violations.
+
+![Captured simulation output showing matching hashes and policy metrics for 1,000 bays](results/screenshots/simulation.png)
+
+**Live MongoDB benchmark.** The fresh run checks 48 short-grid trials. The command below the run displays the saved 100-bay measurements used in report Table II, including the drop from 60,000 to 2,640 document modifications per run.
+
+![Captured benchmark output showing the four policies verified and the report's matched trace metrics](results/screenshots/mongodb.png)
+
+### Results graphs used in the report
+
+![Report figure comparing request savings across capacities and the quiet heartbeat intervals](results/verification/figures/load-sensitivity.png)
+
+![Report figure comparing freshness violations and short-grid replay throughput](results/verification/figures/tradeoff.png)
+
+![Report figure comparing nine measured MongoDB metrics across the four policies on the matched trace](results/verification/figures/matched-performance.png)
+
+![Report figure showing the observed confirmation age and display state during a sensor outage](results/verification/figures/outage.png)
+
 ## Experiments and evidence
 
 | Question | Comparison | Evidence |

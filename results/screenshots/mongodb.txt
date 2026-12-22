@@ -1,0 +1,24 @@
+PS> .\.venv\Scripts\python.exe -m parking.benchmark --output .local/evidence-live
+8 bays, p=0.01, repeat 1: four policies verified
+8 bays, p=0.01, repeat 2: four policies verified
+8 bays, p=0.01, repeat 3: four policies verified
+8 bays, p=0.1, repeat 1: four policies verified
+8 bays, p=0.1, repeat 2: four policies verified
+8 bays, p=0.1, repeat 3: four policies verified
+24 bays, p=0.01, repeat 1: four policies verified
+24 bays, p=0.01, repeat 2: four policies verified
+24 bays, p=0.01, repeat 3: four policies verified
+24 bays, p=0.1, repeat 1: four policies verified
+24 bays, p=0.1, repeat 2: four policies verified
+24 bays, p=0.1, repeat 3: four policies verified
+
+PS> Get-Content results/verification/overlap/summary.csv | ConvertFrom-Csv | Format-Table policy,modified_mean,events_s_mean,write_p95_ms_mean
+
+policy   modified_mean events_s_mean      write_p95_ms_mean
+------   ------------- -------------      -----------------
+adaptive 2640          15512.922912218079 1.8148333333333333
+change   691           44788.08021870417  4.018766666666666
+fixed    1366          28718.519756723752 1.8764666666666667
+periodic 60000         619.4039082599326  1.9572
+
+Table above reads the saved 100-bay trials used in the report.
