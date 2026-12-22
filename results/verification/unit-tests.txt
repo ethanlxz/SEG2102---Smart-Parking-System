@@ -1,0 +1,12 @@
+test_boundaries_after_transition (test_parking.PolicyTests.test_boundaries_after_transition) ... ok
+test_failed_ack_does_not_advance (test_parking.PolicyTests.test_failed_ack_does_not_advance) ... ok
+test_independent_scalar_trace_and_decisions (test_parking.PolicyTests.test_independent_scalar_trace_and_decisions) ... ok
+test_initialization_is_quiet (test_parking.PolicyTests.test_initialization_is_quiet) ... ok
+test_invalid_input_and_suppressed_watermark (test_parking.PolicyTests.test_invalid_input_and_suppressed_watermark) ... ok
+test_reference_condition (test_parking.PolicyTests.test_reference_condition) ... ok
+test_vacancy_does_not_reappear_after_silence (test_parking.PolicyTests.test_vacancy_does_not_reappear_after_silence) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.903s
+
+OK

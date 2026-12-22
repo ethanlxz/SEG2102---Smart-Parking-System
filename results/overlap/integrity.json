@@ -1,0 +1,10 @@
+[
+  "schema rejected malformed occupancy",
+  "display role denied update",
+  "rejected conflicting sequence 4 after suppressed reading",
+  "rejected conflicting sequence 2 after suppressed reading",
+  "restart snapshot fences old input",
+  "exact retry reconciled after a lost acknowledgement",
+  "stale database writer rejected by sequence guard",
+  "expired vacancy withdrawn throughout an outage"
+]
