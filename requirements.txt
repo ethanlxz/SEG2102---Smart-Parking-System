@@ -1,0 +1,5 @@
+numpy==2.2.6
+pymongo==4.13.2
+dnspython==2.9.2
+psutil==7.0.0
+

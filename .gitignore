@@ -1,0 +1,8 @@
+.venv/
+.local/
+__pycache__/
+*.pyc
+~$*
+report/*.docx
+Smart Parking Reproducibility.zip
+
